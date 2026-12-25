@@ -12,7 +12,7 @@ and react to it (social robots, assistive robots, conversational agents).
 
 ## Demo
 
-![Demo video](docs/demo.mp4)
+![Demo](docs/demo.gif)
 
 ---
 
@@ -93,7 +93,8 @@ ros2-emotion-aware-assistant/
 ├── test/
 │   └── test_emotions.py            # Unit tests (pytest)
 ├── docs/
-│   └── demo.mp4                    # Demo video
+│   ├── demo.gif                    # Demo GIF (GitHub README)
+│   └── demo.mp4                    # Demo video (full quality)
 ├── resource/                       # ament index marker (required by ROS 2)
 ├── package.xml                     # ROS 2 package manifest
 ├── setup.py / setup.cfg            # Python packaging + node entry points
